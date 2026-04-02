@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>sign up</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body class="bg-black/90">
+    <header class="md:flex w-[99%] fixed justify-between items-center px-8 py-6 uppercase">
+        <div class="text-2xl font-bold text-pink-400 ">the electric scoop</div>
+        <a class="font-bold  hover:underline text-yellow-400 text-sm" href="#">explore flavors</a>
+    </header>
+    <div class="inset-0 fixed z-0 overflow-hidden pointer-events-none p-36">
+        <div class="absolute top-[15%] left-[10%] w-60 h-60 bg-pink-950 blur-[100px] rounded-full"></div>
+        <div class="absolute bottom-[10%] right-[5%] w-96 h-96 bg-yellow-700 blur-[200px] rounded-full"></div>
+        <img class="absolute top-[20%] right-[15%] w-52 h-52 object-cover rounded-full rotate-12 mix-blend-screen opacity-40"
+            src="img/login1.png" alt="">
+        <img class="absolute bottom-[15%] left-[12%] w-44 h-44 object-cover rounded-full -rotate-45 mix-blend-screen opacity-40"
+            src="img/login2.png" alt="">
+    </div>
+    <div class="relative z-10 flex items-start min-h-screen justify-center p-6 py-24">
+        <div class="w-full max-w-[480px] rounded-xl p-8 md:p-12 shadow-[0_40px_80px_rgba(0,0,0,0.5)]">
+            <div class="absolute "></div>
+            <div class="flex rounded-full mb-10 relative p-1.5 bg-black/30">
+                <a href="login.html"
+                    class="relative text-center z-10 w-1/2 font-bold py-2 text-xl uppercase text-white/50 hover:text-white transition-colors"
+                    id="login-btn">login</a>
+                <a href="signup.html"
+                    class="relative text-center z-10 w-1/2 py-2 text-xl font-bold uppercase text-pink-900 bg-pink-400 rounded-full">sign
+                    up</a>
+            </div>
+            <div class="mb-10 text-center">
+                <h1 class="text-5xl text-white mb-4 font-bold">Join The <span class="text-pink-400">Squad.</span></h1>
+                <p class="text-xl text-white/50">Create your account to start scooping.</p>
+            </div>
+            <div class="space-y-7">
+                <div class="space-y-6">
+                    <div>
+                        <label
+                            class="tracking-widest block text-[10px] font-bold uppercase mb-2 ml-1 text-pink-400">full
+                            name</label>
+                        <div class="relative">
+                            <i class="fa-solid fa-user absolute top-3 left-4 text-white/50 text-xl"></i>
+                            <input type="text"
+                                class="w-full rounded-full py-4 pl-12 pr-4 text-white bg-black/20 placeholder:text-white/50 outline-none"
+                                placeholder="Scoop Enthusuast">
+                        </div>
+                    </div>
+                    <div>
+                        <label
+                            class="tracking-widest block text-[10px] font-bold uppercase mb-2 ml-1 text-pink-400">email
+                            address</label>
+                        <div class="relative">
+                            <i class="fa-solid fa-at absolute top-3 left-4 text-white/50 text-xl"></i>
+                            <input type="email"
+                                class="w-full rounded-full py-4 pl-12 pr-4 text-white bg-black/20 placeholder:text-white/50 outline-none"
+                                placeholder="scop@electric.com">
+                        </div>
+                    </div>
+                    <div>
+                        <label
+                            class="tracking-widest block text-[10px] font-bold uppercase mb-2 ml-1 text-pink-400">password</label>
+                        <div class="relative">
+                            <i class="fa-solid fa-lock absolute top-3 left-4 text-white/50 text-xl"></i>
+                            <input type="password"
+                                class="w-full rounded-full py-4 pl-12 pr-4 text-white bg-black/20 placeholder:text-white/50 outline-none"
+                                placeholder="••••••••">
+                        </div>
+                    </div>
+                    <div>
+                        <label
+                            class="tracking-widest block text-[10px] font-bold uppercase mb-2 ml-1 text-pink-400">confirm
+                            password</label>
+                        <div class="relative">
+                            <i class="fa-solid fa-lock absolute top-3 left-4 text-white/50 text-xl"></i>
+                            <input type="password"
+                                class="w-full rounded-full py-4 pl-12 pr-4 text-white bg-black/20 placeholder:text-white/50 outline-none"
+                                placeholder="••••••••">
+                        </div>
+                    </div>
+                </div>
+                <a href="login.html"><button class="bg-pink-400 text-pink-950 uppercase font-bold rounded-full w-full mt-5 py-5 shadow-[0_10px_30px_rgba(255,136,181,0.3)] text-xl hover:scale-95 transition-all ">create account</button></a>
+                <div class="flex items-center gap-4 py-4">
+                    <div class="h-px flex-1 border border-white/50"></div>
+                    <span>or connect with</span>
+                    <div class="h-px flex-1 border border-white/50"></div>
+                </div>
+                <div class="w-full md:flex items-center justify-center gap-8">
+                    <button class="py-4 text-white border rounded-full uppercase text-xs bg-black/30 px-8 hover:bg-black/5"><i class="fa-brands fa-google pe-6"></i>Google</button>
+                    <button class="py-4 text-white border rounded-full text-xs uppercase bg-black/30 px-8 hover:bg-black/5"><i class="fa-brands fa-apple pe-6"></i>apple</button>
+                </div>
+            </div>
+            <p class="text-center text-white/50 mt-5 text-sm">By signing in, you agree to our <a href="#" class="underline text-white hover:text-pink-400">Sweet Terms</a>.</p>
+        </div>
+    </div>
+</body>
+
+</html>

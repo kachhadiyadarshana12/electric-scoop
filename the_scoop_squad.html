@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>the_scoop_squad</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-black/95">
+    <header
+        class="bg-black/90 backdrop-blur-xl fixed w-[95%] left-1/2 -translate-x-1/2 top-2 z-50 md:rounded-full px-4 py-2 ">
+        <div class="flex items-center justify-between">
+            <!-- Logo -->
+            <div class="text-[22px] md:text-[30px] text-pink-400 uppercase font-bold">electric scoop</div>
+            <!-- (mobile) -->
+            <button id="menu-btn" class="text-white text-2xl md:hidden">
+                <i class="bi bi-list"></i>
+            </button>
+            <!-- Menu -->
+            <nav id="menu" class="hidden md:flex items-center gap-6 uppercase text-sm">
+                <a href="flavor_gallery.html" class="text-white hover:text-pink-300 ">flavors</a>
+                <a href="our_electric_journey.html" class="text-white hover:text-pink-400 ">story<a>
+                        <a href="#" class="text-white hover:text-pink-300">locations</a>
+                        <a href="the_scoop_squad.html" class="text-yellow-400 hover:text-pink-300 border-b-4 border-yellow-400">merch</a>
+                        <!-- Icons -->
+                        <div class="flex items-center text-white text-lg ml-4">
+                            <i class="bi bi-lock px-2 hover:text-pink-300"></i>
+                            <a href="login.html"><i class="bi bi-person px-2 hover:text-pink-300"></i></a>
+                        </div>
+            </nav>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden flex-col mt-4 space-y-3 text-center uppercase md:hidden">
+            <a href="flavor_gallery.html" class="block text-white hover:text-pink-300">flavors</a>
+            <a href="our_electric_journey.html" class="block text-yellow-400 hover:text-pink-300">story</a>
+            <a href="#" class="block text-white hover:text-pink-300">locations</a>
+            <a href="the_scoop_squad.html" class="block text-white hover:text-pink-300">merch</a>
+            <div class="flex justify-center text-white text-lg mt-2">
+                <i class="bi bi-lock px-3 hover:text-pink-300"></i>
+                <a href="login.html"><i class="bi bi-person px-3 hover:text-pink-300"></i></a>
+            </div>
+        </div>
+    </header>
+    <section class="pt-28 bg-black/90 md:px-14 pl-5 md:pb-20">
+        <div class="w-full">
+            <h1 class="md:text-[123px] text-[50px] leading-none text-white pb-5 font-bold">MEET THE <br> <span
+                    class="italic text-pink-400">VIBE TRIBE</span></h1>
+            <p class=" w-[50%] font-bold md:text-3xl text-white/50">The legends behind the scoops. Each one represents a
+                mood, a
+                flavor, and a strictly cold attitude.</p>
+        </div>
+    </section>
+    <section class="px-14 bg-black/90">
+        <!-- --------------------1st--------------- -->
+        <div class="md:flex align-middle items-center md:py-20">
+            <div class="relative w-full ">
+                <div
+                    class="absolute bg-purple-900 rounded-[50px] w-full h-full blur-[80px] hover:bg-purple-600 transition-colors">
+                </div>
+                <div class="relative shadow-[0_40px_80px_rgba(194,128,255,0.1)] rounded-[50px] bg-purple-300">
+                    <img class="w-full h-full rounded-[50px] hover:scale-105 transition-transform" src="/img/squad1.jpg"
+                        alt="squad1">
+                </div>
+                <div
+                    class="absolute uppercase rounded-full bg-yellow-400 px-8 py-4 font-bold -right-5 -bottom-5 -rotate-6 shadow-xl hover:rotate-0 transition-transform">
+                    no drama
+                </div>
+            </div>
+            <div class="md:pt-6  w-full ps-10">
+                <h2 class="uppercase text-purple-400 font-bold md:text-7xl text-4xl pb-5 trac">the chill cat</h2>
+                <p class="md:text-2xl pt-2 pb-5 text-white">If vibes were a person, they'd be this cat. Known for never
+                    letting
+                    anything—not even a triple scoop—get them heated. They navigate the city with a perpetual brain
+                    freeze and zero stress.</p>
+                <div class="p-6 md:flex items-center border-l-8 border-purple-00 rounded-[25px] bg-black/25">
+                    <div class="text-4xl">🍨</div>
+                    <div class="px-3">
+                        <p class="text-purple-400 uppercase text-sm ">favorite flavor</p>
+                        <p class="font-bold text-2xl uppercase text-white">lavender dreamsicle</p>
+                    </div>
+                </div>
+                <button
+                    class="px-10 py-4 rounded-full text-lg uppercase bg-pink-400 mt-5 font-bold text-pink-950 hover:scale-105 transition-all shadow-[0_10px_30px_rgba(255,136,181,0.3)]">shop
+                    cat's picks</button>
+            </div>
+        </div>
+    </section>
+    <section class="px-14 bg-black/90 pb-9">
+        <!-- ------------------2nd------------------- -->
+        <div class="md:flex align-middle items-center py-20">
+            <div class="w-full pe-10">
+                <h2 class="uppercase text-purple-400 font-bold text-7xl pb-5 ">the buzz bee</h2>
+                <p class="text-2xl pt-2 pb-5 text-white">Hyper-active, hyper-caffeinated, and constantly zooming. This
+                    bee doesn't just pollinate; they
+                    ignite. If there's a party, the Buzz Bee is already there with a double espresso shot in their
+                    scoop.</p>
+                <div class="p-6 flex items-center border-l-8 border-purple-500 rounded-[25px] bg-black/25">
+                    <div class="text-4xl text-orange-400"><i class="bi bi-lightning-charge"></i></div>
+                    <div class="px-3">
+                        <p class="text-purple-400 uppercase text-sm ">favorite flavor</p>
+                        <p class="font-bold text-2xl uppercase text-white">electric espresso srunch</p>
+                    </div>
+                </div>
+                <button
+                    class="px-10 py-4 rounded-full text-lg uppercase bg-yellow-400 mt-5 font-bold text-black/80 hover:scale-105 transition-all shadow-[0_10px_30px_rgba(245,231,1,0.2)]">get
+                    buzzes</button>
+            </div>
+            <div class="relative w-full">
+                <div
+                    class="absolute bg-yellow-400 rounded-[50px] w-full h-full blur-[80px] hover:bg-yellow-300 transition-colors">
+                </div>
+                <div class="relative shadow-[0_40px_80px_rgba(194,128,255,0.1)] rounded-[50px] bg-yellow-300">
+                    <img class=" w-full h-full rounded-[50px] hover:scale-105 transition-transform"
+                        src="/img/squad2.jpg" alt="squad1">
+                </div>
+                <div
+                    class="absolute uppercase rounded-full bg-pink-400 text-pink-950 px-8 py-4 font-bold -left-5 -top-5 rotate-12 shadow-xl hover:rotate-0 transition-transform">
+                    stay buzzy
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="px-14 relative bg-black/90 overflow-hidden ">
+        <div
+            class=" w-full h-full absolute opacity-20 bg-pink-500 hover:opacity-40 transition-opacity blur-3xl rounded-[100px]">
+        </div>
+        <div class=" w-full relative md:flex items-center bg-black/85 rounded-[100px] p-16">
+            <div class="w-full">
+                <img class="rounded-[100px] hover:scale-105 overflow-hidden shadow-2xl" src="/img/squad3.jpg" alt="">
+            </div>
+            <div class="relative w-full">
+                <div>
+                    <span class="px-4 py-1 rounded-full uppercase bg-pink-950 text-pink-400 ">legendary tier</span>
+                    <h2 class="italic text-white text-8xl uppercase pb-8 font-bold">the scoop <br> squad</h2>
+                </div>
+                <p class="text-3xl text-white/50 ">The ultimate power trio. Separately, they're snacks. Together,
+                    they're a symphony of chaos and creaminess. They move as one, they freeze as one.</p>
+                <div class="md:flex gap-8 mt-8">
+                    <div class="p-6 rounded-[25px] font-bold uppercase bg-white/5">
+                        <p class="text-pink-400">squad goal</p>
+                        <p class="text-white text-[20px]">triple threat sundae</p>
+                    </div>
+                    <div class="p-6 rounded-[25px] font-bold uppercase bg-white/5">
+                        <p class="text-yellow-400">power level</p>
+                        <p class="text-white text-[20px]">over 9000 calories</p>
+                    </div>
+                </div>
+                <button
+                    class="w-full bg-white rounded-full px-10 py-6 font-bold text-2xl uppercase mt-8 hover:bg-pink-200 hover:scale-105 transition-transform">join
+                    the
+                    squad</button>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-14 px-4 uppercase md:flex justify-between bg-[rgba(19,19,19,0.94)]">
+        <div>
+            <div class="text-pink-400 text-[20px] font-bold">electric scoop</div>
+            <div class="text-white/40">&copy;2024 the electric scoop. stay cold.</div>
+        </div>
+        <div class="text-white/60">
+            <a class="px-2 hover:text-yellow-400" href="#">instagram</a>
+            <a class="px-2 hover:text-yellow-400" href="#">tiktok</a>
+            <a class="px-2 hover:text-yellow-400" href="#">privacy</a>
+            <a class="px-2 hover:text-yellow-400" href="#">terms</a>
+        </div>
+    </footer>
+    <script>
+        const btn = document.getElementById("menu-btn");
+        const mobileMenu = document.getElementById("mobile-menu");
+
+        btn.addEventListener("click", () => {
+            mobileMenu.classList.toggle("hidden");
+        });
+    </script>
+</body>
+
+</html>
