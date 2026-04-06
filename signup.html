@@ -12,9 +12,33 @@
 </head>
 
 <body class="bg-black/90">
-    <header class="md:flex w-[99%] fixed justify-between items-center px-8 py-6 uppercase">
-        <div class="text-2xl font-bold text-pink-400 ">the electric scoop</div>
-        <a class="font-bold  hover:underline text-yellow-400 text-sm" href="#">explore flavors</a>
+    <header
+        class="bg-black/90 backdrop-blur-xl fixed w-[95%] left-1/2 -translate-x-1/2 top-2 z-50 md:rounded-full px-4 py-2 ">
+        <div class="flex items-center justify-between">
+            <!-- Logo -->
+            <div class="text-[22px] md:text-[30px] text-pink-400 uppercase font-bold">electric scoop</div>
+            <!-- (mobile) -->
+            <button id="menu-btn" class="text-white text-2xl md:hidden">
+                <i class="bi bi-list"></i>
+            </button>
+            <!-- Menu -->
+            <nav id="menu" class="hidden md:flex justify-between gap-6 uppercase text-sm">
+                <a href="index.html" class="text-white hover:text-pink-400 ">home</a>
+                        <!-- Icons -->
+                <div class="flex items-center text-white text-lg ml-4">
+                    <i class="bi bi-lock px-2 hover:text-pink-400"></i>
+                    <a href="login.html"><i class="bi bi-person px-2 hover:text-pink-400"></i></a>
+                </div>
+            </nav>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden flex-col mt-4 space-y-3 text-center uppercase md:hidden">
+            <a href="index.html" class="text-white hover:text-pink-400 ">home</a>
+            <div class="flex justify-center text-white text-lg mt-2">
+                <a href="login.html"><i class="bi bi-person px-3 hover:text-pink-300"></i></a>
+            </div>
+        </div>
     </header>
     <div class="inset-0 fixed z-0 overflow-hidden pointer-events-none p-36">
         <div class="absolute top-[15%] left-[10%] w-60 h-60 bg-pink-950 blur-[100px] rounded-full"></div>
